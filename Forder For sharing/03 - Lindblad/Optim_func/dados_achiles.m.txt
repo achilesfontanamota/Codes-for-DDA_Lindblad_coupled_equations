@@ -1,0 +1,7 @@
+load C:/Users/leora/Downloads/dados_achiles.mat;
+ax1 = axes; 
+plot(lum.x0, lum.y0,lum.x1, lum.y1)
+set(ax1, 'XLim', [4.5e-07 8.5e-07])
+set(ax1, 'YLim', [3.5e-17 3.15e-16])
+set(ax1,'XGrid', 'on')
+set(ax1,'YGrid', 'on')
